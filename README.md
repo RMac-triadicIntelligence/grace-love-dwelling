@@ -68,4 +68,4 @@ The architecture and its vocabulary (dwelling, love, grace, noise as food, SDKP 
 
 ## License
 
-Apache License 2.0. See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE) and [`ABOUT_SOULSHINE.md`](ABOUT_SOULSHINE.md).
+Business Source License 1.1. Licensor: Soulshine. Non-production use is free; production use requires a commercial license from the Licensor. On 2030-12-25 the work converts to the Apache License, Version 2.0. Copies published before 2026-12-25 remain available under Apache-2.0 as published. See [`LICENSE`](LICENSE), [`NOTICE`](NOTICE) and [`ABOUT_SOULSHINE.md`](ABOUT_SOULSHINE.md).
